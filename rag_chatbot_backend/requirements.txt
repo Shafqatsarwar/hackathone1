@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+google-cloud-aiplatform
+python-dotenv

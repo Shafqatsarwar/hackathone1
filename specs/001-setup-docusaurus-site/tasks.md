@@ -11,7 +11,7 @@
 
 **Purpose**: Create the Docusaurus project directory using the official generator.
 
-- [ ] T001 At the repository root, run the command `npx create-docusaurus@latest physical-ai-book classic`. This will create a new folder named `physical-ai-book` with the project files.
+- [x] T001 At the repository root, run the command `npx create-docusaurus@latest physical-ai-book classic`. This will create a new folder named `physical-ai-book` with the project files.
 - [ ] T002 Rename the newly created `physical-ai-book` directory to `docusaurus` to match the project structure defined in `plan.md`.
 
 ---
